@@ -4,6 +4,7 @@
 1. `docker-compose up -d` (Sobe o banco no Docker)
 2. `npm install` (Baixa os pacotes)
 3. `node server.js` (Roda a API na porta 3333)
+4. `npx prisma db push` (Cria as tabelas para um container vazio)
 
 ---
 
